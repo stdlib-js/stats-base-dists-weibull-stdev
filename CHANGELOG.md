@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-29)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`d8a45f5`](https://github.com/stdlib-js/stdlib/commit/d8a45f5fdf0eab56bbd1800ee45436b8b74a182d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/weibull/stdev` [(#17848)](https://github.com/stdlib-js/stdlib/pull/17848) _(by Poorav Rastogi)_
 -   [`b22739d`](https://github.com/stdlib-js/stdlib/commit/b22739dd49f02b1b641d65320cec1a8e49815e23) - **test:** migrate `stats/base/dists/weibull/stdev` to ULP-based assertions [(#14469)](https://github.com/stdlib-js/stdlib/pull/14469) _(by Athan Reines)_
 -   [`f38e8a7`](https://github.com/stdlib-js/stdlib/commit/f38e8a7b433e0e9888eb57c83f4374073089ad85) - **docs:** clean-up parameters in Julia fixtures scripts _(by Philipp Burckhardt)_
 
@@ -25,10 +26,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Poorav Rastogi
 
 </section>
 
